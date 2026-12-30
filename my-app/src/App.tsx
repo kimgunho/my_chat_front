@@ -1,5 +1,11 @@
+import Users from "./users";
+
 function App() {
-  return <div>hello world</div>;
+  return (
+    <div>
+      <Users />
+    </div>
+  );
 }
 
 export default App;
